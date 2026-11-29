@@ -14,6 +14,12 @@ This roadmap tracks improvements to the GitHub profile and portfolio repository.
 - [x] Document the visual and editorial design system.
 - [x] Add changelog and roadmap files.
 - [ ] Review all links after future repository renames or moves.
+- [x] Build a standalone responsive portfolio website.
+- [x] Add searchable and filterable project cards.
+- [x] Add five individual project pages.
+- [x] Add a GitHub Pages deployment workflow.
+- [ ] Enable GitHub Pages in repository settings and verify the live deployment.
+- [ ] Test the website visually on mobile and desktop.
 
 ## Documentation quality
 
