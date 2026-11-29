@@ -6,6 +6,7 @@
 
 <a href="https://youtube.com/@ItsElarumi"><img src="https://img.shields.io/badge/YOUTUBE-ELARUMI-ff0033?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
 <a href="https://github.com/ItsElarumi"><img src="https://img.shields.io/badge/GITHUB-@ItsElarumi-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://itselarumi.github.io/ItsElarumi/"><img src="https://img.shields.io/badge/WEBSITE-ELARUMI-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Elarumi website"/></a>
 
 <br/><br/>
 
@@ -185,6 +186,10 @@ Areas of experimentation:
 ### 🧩 Independent web projects
 
 I also experiment with websites, forms, dashboards, small utilities, and backend-connected interfaces. These projects help me explore the practical details behind a reliable web experience: data structures, validation, deployment, privacy, and maintenance.
+
+## 06 — Website
+
+**[Visit the Elarumi website →](https://itselarumi.github.io/ItsElarumi/)** — a standalone portfolio with project discovery and individual project pages. The website source lives in `site/` and is deployed through GitHub Actions.
 
 ## 06 — Project Directory
 
