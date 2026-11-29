@@ -101,3 +101,16 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   .analytics-consent { left: 12px; right: 12px; bottom: 12px; align-items: stretch; flex-direction: column; gap: 13px; padding: 17px; }
   .analytics-consent-actions { display: grid; grid-template-columns: 1fr 1fr; }
 }
+
+/* Persistent analytics privacy controls and preference dialog. */
+.analytics-settings-trigger{position:fixed;z-index:29;left:16px;bottom:16px;min-height:36px;padding:8px 12px;border:1px solid rgba(180,190,255,.24);border-radius:6px;background:rgba(13,16,33,.94);color:#cbd1e8;font:inherit;font-size:10px;font-weight:700;cursor:pointer;box-shadow:0 8px 28px rgba(0,0,0,.22)}
+.analytics-settings-trigger:hover{border-color:#a78bfa;color:#fff}
+.analytics-consent-copy a,.analytics-settings-card a{color:#9edcf7;text-decoration:underline;text-underline-offset:3px}
+.analytics-settings-panel{position:fixed;z-index:40;inset:0;display:grid;place-items:center;padding:18px;background:rgba(3,5,14,.76);backdrop-filter:blur(8px)}
+.analytics-settings-card{position:relative;width:min(100%,480px);padding:30px;border:1px solid rgba(180,190,255,.24);border-radius:12px;background:#101326;box-shadow:0 24px 80px rgba(0,0,0,.55)}
+.analytics-settings-card h2{margin:0 35px 12px 0;font-size:24px;letter-spacing:-.04em}
+.analytics-settings-card p{color:#aeb5ca;font-size:13px;line-height:1.7}
+.analytics-settings-card .analytics-current-choice{padding:10px 12px;border:1px solid var(--line);border-radius:6px}
+.analytics-settings-close{position:absolute;top:12px;right:14px;width:34px;height:34px;border:1px solid var(--line);border-radius:6px;background:transparent;color:#fff;font-size:22px;cursor:pointer}
+.analytics-settings-card .analytics-consent-actions{margin-top:20px}
+@media(max-width:650px){.analytics-settings-trigger{left:12px;bottom:12px}.analytics-consent{bottom:58px}.analytics-settings-card{padding:25px 20px}}
