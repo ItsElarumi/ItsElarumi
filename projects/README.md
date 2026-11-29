@@ -18,15 +18,78 @@ This directory documents selected projects associated with the Elarumi creator a
 
 A project appearing here is not automatically a finished product, public release, or actively maintained service. Status descriptions are deliberately conservative and should be updated as work is verified.
 
-## Project index
+## Explore the projects
 
-| Project | Area | Current description | Documentation |
-|---|---|---|---|
-| Digital research & awareness | Research / online safety | Public-interest research resource maintained in a separate repository | [Open project](digital-research.md) |
-| StockPilot AI | Python / finance data | Personal market-research and paper-trading experiment | [Open project](stockpilot.md) |
-| Elarumi VR | Social VR / creative technology | Early independent social-VR concept | [Open project](elarumi-vr.md) |
-| Unstable SMP editing | Video / storytelling | Short-form editing workflow for gameplay narratives | [Open project](unstable-smp.md) |
-| Independent web experiments | Web development | Websites, forms, dashboards, and backend-connected interfaces | [Open project](web-experiments.md) |
+Each project has a detailed overview and a dedicated folder README. The pages use a shared Elarumi visual identity and include scope, status, technical or creative direction, limitations, and next steps.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🔎 Digital Research & Awareness
+
+<img src="../assets/projects/digital-research.svg" width="100%" alt="Digital research banner"/>
+
+Evidence-led research, transparency, responsible reporting, and online safety.
+
+[Overview](digital-research.md) · [Project guide](digital-research/README.md) · [Source repository](https://github.com/vaevyrr/sanctioned-suicide-osint)
+
+</td>
+<td width="50%" valign="top">
+
+### 📈 StockPilot AI
+
+<img src="../assets/projects/stockpilot.svg" width="100%" alt="StockPilot AI banner"/>
+
+Python market-research prototype, company comparisons, watchlists, and paper trading.
+
+[Overview](stockpilot.md) · [Project guide](stockpilot/README.md)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌐 Elarumi VR
+
+<img src="../assets/projects/elarumi-vr.svg" width="100%" alt="Elarumi VR banner"/>
+
+An accessible social-VR concept with low-poly worlds, creation, and community.
+
+[Overview](elarumi-vr.md) · [Project guide](elarumi-vr/README.md)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎮 Unstable SMP Editing
+
+<img src="../assets/projects/unstable-smp.svg" width="100%" alt="Unstable SMP banner"/>
+
+Narrative-first short-form editing workflows, vertical production, and quality control.
+
+[Overview](unstable-smp.md) · [Project guide](unstable-smp/README.md)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🧩 Independent Web Experiments
+
+Web interfaces, APIs, backend systems, privacy, security, and deployment workflows.
+
+[Overview](web-experiments.md) · [Project guide](web-experiments/README.md)
+
+</td>
+</tr>
+</table>
+
+## Portfolio documentation
+
+- [Portfolio architecture](../docs/architecture.md)
+- [Elarumi design system](../docs/design-system.md)
+- [Changelog](../CHANGELOG.md)
+- [Portfolio roadmap](../ROADMAP.md)
 
 ## How to read project status
 
