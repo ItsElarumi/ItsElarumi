@@ -39,6 +39,13 @@ jobs:
       - name: Build blog pages and update sitemap
         run: python scripts/build_blog.py
 
+      - name: Verify CMS source files are excluded from deployment
+        run: |
+          if find site/blog/articles -type f -name '*.md' -print -quit | grep -q .; then
+            echo 'ERROR: CMS Markdown source files must not be deployed.'
+            exit 1
+          fi
+
       - name: Stamp deployment version for automatic cache updates
         run: |
           sed -i "s/__BUILD_ID__/${GITHUB_SHA}/g" ./site/assets/js/site.js
