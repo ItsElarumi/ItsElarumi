@@ -9,113 +9,258 @@
 
 <br/><br/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Creator+%C2%B7+Developer+%C2%B7+Builder;Exploring+technology+and+the+world+around+us;Building+ideas+into+something+real" alt="Typing introduction"/></a>
+<a href="https://readme-typing-svg.demolab.com/"><img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=760&lines=Creator+%C2%B7+Developer+%C2%B7+Builder;Technology+%C2%B7+Creativity+%C2%B7+Digital+Awareness;Turning+ideas+into+real+projects;Learning+by+building%2C+testing%2C+and+improving" alt="Animated introduction"/></a>
 
-**Technology. Creativity. Curiosity.**
+### Technology · Creativity · Curiosity
 
-*This is Elarumi. Beyond the Game.*
+**This is Elarumi. Beyond the Game.**
+
+<sub>Documentaries & Originals • Technology • Gaming • Awareness & Education • Commentary</sub>
 
 </div>
 
 ---
 
-## 👋 About
+## 01 — Introduction
 
-I'm **Elarumi** — a variety creator and independent builder interested in technology, entertainment, gaming, storytelling, and the world around us.
+Hi, I'm **Elarumi** — an independent creator, developer, and builder with a broad interest in technology, entertainment, gaming, storytelling, and the world around us.
 
-I enjoy exploring how things work, learning by building, and turning ideas into useful projects. My work spans creative media, web development, digital awareness, research, and experimentation.
+I like exploring ideas that sit at the intersection of creativity and technology: a website that makes information easier to understand, a tool that removes repetitive work, a research project that documents what can be verified, or a piece of content that makes someone look at a subject differently.
 
-- 🔭 Building websites, tools, and independent digital projects.
-- 🌱 Exploring backend development, APIs, automation, and software design.
-- 🛡️ Interested in online safety, digital awareness, and responsible research.
-- 🎬 Creating content and stories across technology, entertainment, and gaming.
-- 🧪 Learning through prototyping, testing, debugging, and improving.
+I approach projects as opportunities to learn. That means planning, researching, building, testing, finding what breaks, fixing it, and improving the result over time. I care about the finished experience, not just getting something to run once.
 
-## 🧭 What I Do
+My work is varied by design. Elarumi is a creator identity as well as a place to experiment with software, media, research, and new ideas.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## 02 — What Elarumi Is About
 
-### 💻 Development
-Websites, interfaces, backend systems, APIs, and practical tools.
+The Elarumi identity is built around curiosity, independent thinking, and making things that have a purpose.
 
-### ⚙️ Automation
-Finding ways to make workflows more useful, reliable, and efficient.
+| Area | What it means |
+|---|---|
+| **Documentaries & Originals** | Original concepts, researched stories, explainers, and creative productions. |
+| **Awareness & Education** | Digital awareness, online safety, responsible technology use, and accessible information. |
+| **Technology** | Software, tools, emerging technology, web projects, and practical experimentation. |
+| **Gaming** | Gaming culture, experiences, commentary, and creative projects around games. |
+| **Commentary & Discussions** | Thoughtful discussion of online events, communities, technology, and the wider world. |
 
-</td>
-<td width="50%" valign="top">
+The common thread is simple: make complicated subjects more understandable, make useful things easier to access, and keep learning along the way.
 
-### 🎥 Content & Storytelling
-Documentaries, originals, commentary, gaming, and technology content.
+## 03 — Development Interests
 
-### 🔐 Digital Awareness
-Online safety education, responsible OSINT research, and transparency-focused projects.
+I am interested in the complete journey from an idea to a working project.
 
-</td>
-</tr>
-</table>
+### Web development
+- Building and improving websites.
+- Structuring pages so information is clear and easy to navigate.
+- Creating responsive layouts for mobile and desktop.
+- Working with HTML, CSS, and JavaScript.
+- Connecting frontends to APIs and backend services.
 
-## 🛠️ Technologies & Tools
+### Backend systems & APIs
+- Designing request and response flows.
+- Handling form submissions and validation.
+- Working with databases and structured data.
+- Separating public-facing interfaces from private server-side logic.
+- Thinking about authentication, permissions, rate limits, and data minimisation.
+
+### Python & practical tools
+- Building small utilities and larger experiments.
+- Exploring data collection, processing, and presentation.
+- Working with Flask for web applications.
+- Using scripts to reduce repetitive tasks and support workflows.
+
+### Automation & infrastructure
+- Exploring how services connect and communicate.
+- Working with Git and GitHub-based workflows.
+- Learning deployment, configuration, environment variables, and secret management.
+- Experimenting with hosted platforms and serverless functions.
+
+### Interface & user experience
+- Making interfaces understandable rather than unnecessarily complicated.
+- Paying attention to spacing, typography, colour, hierarchy, and consistency.
+- Treating accessibility and mobile usability as part of the build, not optional extras.
+
+## 04 — Technologies & Tools
+
+These are technologies and platforms I work with, explore, or use in project workflows. The list is not intended as a claim of equal expertise in every tool.
 
 <div align="center">
+
+**Languages & Web**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+**Frameworks & Data**
+
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**Development & Platforms**
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=111111)
+![Termux](https://img.shields.io/badge/Termux-000000?style=for-the-badge&logo=android&logoColor=white)
 
 </div>
 
-## 🚀 Featured Project
+## 05 — Projects & Experiments
+
+I use projects to explore different problems, learn new approaches, and develop practical experience. Some are public-facing projects; others are ongoing experiments or concepts. Their inclusion here does not imply that every idea is complete or publicly released.
+
+### 🔎 Investigative research & digital awareness
+
+**Sanctioned Suicide OSINT**
+
+A public-interest research and awareness project documenting publicly available information relating to a harmful online service.
+
+Areas of work include:
+- Organising research into a structured public resource.
+- Separating documented observations from interpretation.
+- Keeping source material and supporting evidence traceable.
+- Communicating uncertainty and limitations clearly.
+- Publishing corrections and maintaining transparency.
+- Promoting online safety without directing people towards harmful material.
+
+[Visit the project repository](https://github.com/vaevyrr/sanctioned-suicide-osint) · [Open the website](https://vaevyrr.github.io/sanctioned-suicide-osint/)
+
+### 📈 Finance & data experimentation
+
+**StockPilot AI**
+
+A personal stock-research and paper-trading application experiment.
+
+Exploration areas:
+- Market data presentation and company research.
+- Technical indicators and historical price analysis.
+- Comparing companies using a consistent set of metrics.
+- Watchlists and portfolio tracking.
+- Simulated trades using a virtual balance.
+- Presenting research signals as information rather than guaranteed predictions.
+
+### 🌐 Social technology & virtual experiences
+
+**Elarumi VR**
+
+An independent social VR concept exploring accessible, creative virtual spaces.
+
+The direction includes:
+- Social spaces and shared experiences.
+- User-created worlds and activities.
+- A playful, low-poly visual direction.
+- Accessibility and approachability.
+- Exploring how creation and community features could work together.
+
+### 🎮 Gaming content & editing workflows
+
+**Unstable SMP editing**
+
+A short-form editing workflow focused on turning longer gameplay narratives into concise vertical videos.
+
+Areas of experimentation:
+- Finding strong story moments and hooks.
+- Structuring edits around a clear beginning, escalation, and payoff.
+- Vertical 9:16 framing for short-form platforms.
+- Audio, pacing, captions, and visual emphasis.
+- Creating repeatable editing and export workflows.
+
+### 🧩 Independent web projects
+
+I also experiment with websites, forms, dashboards, small utilities, and backend-connected interfaces. These projects help me explore the practical details behind a reliable web experience: data structures, validation, deployment, privacy, and maintenance.
+
+## 06 — How I Approach Projects
+
+I prefer building in stages rather than treating the first working version as the finished product.
+
+1. **Understand the problem** — establish what the project should do, who it is for, and what constraints matter.
+2. **Research first** — check documentation, existing approaches, dependencies, and potential risks.
+3. **Plan the structure** — decide how the interface, application logic, data, and services fit together.
+4. **Build incrementally** — make changes in manageable pieces that can be tested.
+5. **Test the actual behaviour** — check expected paths, edge cases, errors, and usability.
+6. **Improve the experience** — refine design, accessibility, clarity, and performance.
+7. **Document the result** — explain setup, configuration, limitations, and what remains to be done.
+
+I value honest project status. A prototype is a prototype; a planned feature is not a released feature; and a successful deployment is not proof that every edge case has been tested.
+
+## 07 — Principles
+
+- **Curiosity:** Keep asking how things work and why they work that way.
+- **Clarity:** Make information and interfaces easier to understand.
+- **Evidence:** Distinguish what is known, what is inferred, and what remains uncertain.
+- **Privacy:** Collect less data where possible and handle sensitive information carefully.
+- **Security:** Treat validation, access control, and secret management as core requirements.
+- **Accessibility:** Consider different devices, users, and ways of interacting.
+- **Iteration:** Test, learn, correct, and improve.
+- **Transparency:** Be clear about limitations, project status, and mistakes.
+
+## 08 — GitHub
+
+This account is where I share code, experiments, project documentation, and development work.
 
 <div align="center">
 
-<a href="https://github.com/vaevyrr/sanctioned-suicide-osint">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=vaevyrr&repo=sanctioned-suicide-osint&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=38BDF8" alt="Sanctioned Suicide OSINT repository card"/>
-</a>
-
-</div>
-
-**Sanctioned Suicide OSINT** — An investigative research and digital-awareness project focused on documenting publicly available information, source transparency, and online safety.
-
-More projects and experiments will be added here as they become publicly available.
-
-## 📊 GitHub Overview
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ItsElarumi&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&bg_color=0D1117&title_color=A78BFA&icon_color=38BDF8&text_color=C9D1D9" alt="GitHub statistics"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ItsElarumi&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" alt="Most used languages"/>
+<img src="https://github-readme-stats.vercel.app/api?username=ItsElarumi&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&bg_color=0D1117&title_color=A78BFA&icon_color=38BDF8&text_color=C9D1D9" height="180" alt="GitHub profile statistics"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ItsElarumi&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" height="180" alt="Most used languages"/>
 
 <br/>
 
 <img src="https://streak-stats.demolab.com?user=ItsElarumi&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=38BDF8&currStreakLabel=A78BFA" alt="GitHub contribution streak"/>
 
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ItsElarumi&bg_color=0D1117&color=C9D1D9&line=A78BFA&point=38BDF8&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
+
 </div>
 
-## 🌐 Find Me
+<sub>Statistics and activity cards are generated by third-party services. Their availability and displayed data may vary.</sub>
+
+## 09 — Content & Community
+
+Elarumi is also a content identity. The channel explores more than one category, bringing together technology, entertainment, gaming, storytelling, awareness, and commentary.
+
+**Content areas**
+- Documentaries & Originals
+- Awareness & Education
+- Technology
+- Gaming
+- Commentary & Discussions
 
 <div align="center">
 
-[![YouTube](https://img.shields.io/badge/YouTube-@ItsElarumi-FF0033?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@ItsElarumi)
-[![GitHub](https://img.shields.io/badge/GitHub-@ItsElarumi-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ItsElarumi)
+[![YouTube](https://img.shields.io/badge/Subscribe-YouTube-FF0033?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@ItsElarumi)
+[![GitHub](https://img.shields.io/badge/Explore-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ItsElarumi)
 
 </div>
+
+## 10 — Collaboration
+
+I'm interested in constructive collaboration around:
+- Creative technology and web projects.
+- Useful tools, automation, and workflow improvements.
+- Digital awareness and responsible research.
+- Content production and storytelling.
+- Experiments that can be tested, documented, and improved.
+
+If you reach out about a project, a useful introduction includes what you're building, what problem you're trying to solve, and how you think we could work together.
 
 ---
 
 <div align="center">
 
-**ELARUMI**  
-*Beyond the Game. Beyond Expectations.*
+### ELARUMI
 
-<sub>Building • Learning • Creating • Improving</sub>
+**Beyond the Game. Beyond Expectations.**
+
+<sub>Technology • Creativity • Curiosity • Building for what comes next</sub>
+
+<br/>
+
+*Thanks for visiting. Have a look around, explore the projects, and follow along as things develop.*
 
 </div>
