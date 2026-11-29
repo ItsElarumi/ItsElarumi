@@ -84,6 +84,66 @@
   if (search) search.addEventListener("input", filterProjects);
   filterProjects();
 
+  // Google Analytics 4: load only after the visitor opts in to analytics.
+  const GA_MEASUREMENT_ID = "G-49C5FVLMWH";
+  const ANALYTICS_CONSENT_KEY = "elarumi-analytics-consent";
+
+  function enableAnalytics() {
+    if (window.__elarumiAnalyticsLoaded) return;
+    window.__elarumiAnalyticsLoaded = true;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag("consent", "default", {
+      analytics_storage: "denied",
+      ad_storage: "denied",
+      ad_user_data: "denied",
+      ad_personalization: "denied"
+    });
+    window.gtag("consent", "update", { analytics_storage: "granted" });
+    window.gtag("js", new Date());
+    window.gtag("config", GA_MEASUREMENT_ID);
+
+    const tag = document.createElement("script");
+    tag.async = true;
+    tag.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(GA_MEASUREMENT_ID);
+    document.head.appendChild(tag);
+  }
+
+  function showAnalyticsConsent() {
+    let savedChoice = null;
+    try { savedChoice = localStorage.getItem(ANALYTICS_CONSENT_KEY); } catch (_) {}
+    if (savedChoice === "accepted") {
+      enableAnalytics();
+      return;
+    }
+    if (savedChoice === "rejected") return;
+
+    const banner = document.createElement("section");
+    banner.className = "analytics-consent";
+    banner.setAttribute("aria-label", "Analytics cookie preferences");
+    banner.innerHTML = `
+      <div class="analytics-consent-copy">
+        <strong>Help improve Elarumi</strong>
+        <p>With your permission, Google Analytics uses analytics cookies to measure visits and understand which pages are useful. You can reject optional analytics and still use the website.</p>
+      </div>
+      <div class="analytics-consent-actions">
+        <button type="button" class="analytics-consent-reject">Reject</button>
+        <button type="button" class="analytics-consent-accept">Accept analytics</button>
+      </div>
+    `;
+
+    const saveChoice = choice => {
+      try { localStorage.setItem(ANALYTICS_CONSENT_KEY, choice); } catch (_) {}
+      banner.remove();
+      if (choice === "accepted") enableAnalytics();
+    };
+    banner.querySelector(".analytics-consent-accept").addEventListener("click", () => saveChoice("accepted"));
+    banner.querySelector(".analytics-consent-reject").addEventListener("click", () => saveChoice("rejected"));
+    document.body.appendChild(banner);
+  }
+
+  showAnalyticsConsent();
+
   // Register the site-wide updater. The deploy workflow replaces BUILD_ID
   // on every deployment so browsers install the newest worker immediately.
   const BUILD_ID = "__BUILD_ID__";
