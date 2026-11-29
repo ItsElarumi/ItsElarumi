@@ -52,6 +52,10 @@ jobs:
           name: github-pages-${{ github.run_attempt }}
           path: "./site"
 
+      # Give GitHub's artifact API time to index the uploaded Pages artifact.
+      - name: Wait for Pages artifact registration
+        run: sleep 10
+
       - name: Deploy website
         id: deployment
         uses: actions/deploy-pages@v4
