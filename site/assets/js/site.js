@@ -10,6 +10,30 @@
     document.addEventListener("click", event => { if (nav.classList.contains("open") && !nav.contains(event.target) && !menuButton.contains(event.target)) closeMenu(); });
     window.addEventListener("resize", () => { if (window.innerWidth > 650) closeMenu(); });
   }
+  // Make the community easy to find from every page that loads this script.
+  const discordUrl = "https://discord.gg/5fCt8RN3kM";
+  const header = document.querySelector(".site-header");
+  if (header && !header.querySelector(".discord-header-link")) {
+    const link = document.createElement("a");
+    link.className = "discord-header-link";
+    link.href = discordUrl;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.textContent = "Join Discord ↗";
+    header.insertBefore(link, header.querySelector(".nav-cta") || null);
+  }
+  const footer = document.querySelector(".footer-inner");
+  if (footer && !footer.querySelector(".discord-footer-link")) {
+    const link = document.createElement("a");
+    link.className = "discord-footer-link";
+    link.href = discordUrl;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.textContent = "Join the Discord ↗";
+    const meta = footer.querySelector(".footer-meta");
+    if (meta) meta.insertBefore(link, meta.firstChild);
+    else footer.appendChild(link);
+  }
   const year = document.querySelector("#year");
   if (year) year.textContent = new Date().getFullYear();
   const search = document.querySelector("#project-search"), cards = [...document.querySelectorAll(".project-card")], chips = [...document.querySelectorAll(".filter-chip")], noResults = document.querySelector("#no-results"), count = document.querySelector("#project-count");
