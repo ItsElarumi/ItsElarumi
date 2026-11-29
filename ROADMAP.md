@@ -18,7 +18,7 @@ This roadmap tracks improvements to the GitHub profile and portfolio repository.
 - [x] Add searchable and filterable project cards.
 - [x] Add five individual project pages.
 - [x] Add a GitHub Pages deployment workflow.
-- [ ] Enable GitHub Pages in repository settings and verify the live deployment.
+- [x] Enable GitHub Pages in repository settings and verify the successful deployment workflow.
 - [ ] Test the website visually on mobile and desktop.
 
 ## Documentation quality
@@ -42,7 +42,7 @@ This roadmap tracks improvements to the GitHub profile and portfolio repository.
 - [ ] Check Markdown links and relative asset paths.
 - [ ] Validate SVG files.
 - [ ] Check Mermaid diagrams render on GitHub.
-- [ ] Review accessibility text and heading hierarchy.
+- [x] Add a skip link, visible keyboard focus, accessible filter state and live search-result feedback to the website.\n- [ ] Review accessibility text and heading hierarchy across all documentation pages.
 - [ ] Keep the changelog concise and chronological.
 
 ## Status policy
