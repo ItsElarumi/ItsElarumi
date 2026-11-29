@@ -57,15 +57,49 @@ content:
         path: site/robots.txt
         format: code
   - name: articles
-    label: Blog and news articles (HTML)
+    label: Blog and news articles
     type: collection
     path: site/blog/articles
-    filename: "{primary}.html"
-    format: code
+    filename: "{primary}.md"
+    format: yaml-frontmatter
+    fields:
+      - name: title
+        label: Article title
+        type: string
+        required: true
+      - name: description
+        label: Short description for search and sharing
+        type: text
+        required: true
+      - name: date
+        label: Publication date
+        type: date
+        required: true
+      - name: category
+        label: Category
+        type: select
+        options:
+          values:
+            - Technology
+            - Digital awareness
+            - Research
+            - Gaming
+            - Creator updates
+            - Commentary
+      - name: published
+        label: Publish this article
+        type: boolean
+        description: Turn this on to include the article in the public blog.
+      - name: body
+        label: Article content
+        type: rich-text
     view:
+      fields: [title, date, category, published]
       primary: title
-      sort: title
-      order: asc
+      sort: [date, title]
+      default:
+        sort: date
+        order: desc
   - name: site_assets
     label: Site assets
     type: group
