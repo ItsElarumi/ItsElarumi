@@ -7,6 +7,12 @@ This changelog covers the portfolio repository itself. It is not the release his
 ## [Unreleased]
 
 ### Added
+- Standalone responsive Elarumi portfolio website in `site/`.
+- Searchable and filterable project cards with five individual project pages.
+- GitHub Pages deployment workflow, custom favicon and 404 page.
+- Website deployment instructions and responsive/accessibility foundations.
+
+### Existing portfolio additions
 - Portfolio landing page and detailed project documentation.
 - Folder-level README guides for each documented project.
 - Mermaid architecture and workflow diagrams.
