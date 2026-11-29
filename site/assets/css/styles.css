@@ -133,3 +133,64 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   .discord-header-link { display: none; }
   .discord-footer-link { margin-top: 8px; }
 }
+
+/* Dedicated Elarumi investigation-server section. */
+.investigation-section { padding-top: 35px; }
+.investigation-panel {
+  display: grid; grid-template-columns: minmax(0,1.2fr) minmax(270px,.8fr);
+  gap: clamp(28px,5vw,70px); padding: clamp(26px,5vw,58px);
+  border: 1px solid rgba(167,139,250,.25); border-radius: 10px;
+  background: radial-gradient(ellipse at 12% 0%, rgba(117,87,190,.15), transparent 55%), #101326;
+  position: relative; overflow: hidden;
+}
+.investigation-panel:before {
+  content: ""; position: absolute; inset: 0 auto 0 0; width: 2px;
+  background: linear-gradient(180deg,#a78bfa,#579eea,transparent);
+}
+.investigation-copy { position: relative; z-index: 1; }
+.investigation-status,.investigation-aside-kicker {
+  display: flex; align-items: center; gap: 9px; color: #b9a7ff;
+  font-size: 9px; font-weight: 800; letter-spacing: .14em;
+}
+.investigation-status-dot {
+  width: 7px; height: 7px; border-radius: 50%;
+  background: #8bd9bd; box-shadow: 0 0 12px rgba(139,217,189,.55);
+}
+.investigation-copy h2 {
+  margin: 22px 0 18px; font-size: clamp(39px,5.2vw,62px);
+  line-height: 1.04; letter-spacing: -.065em;
+}
+.investigation-copy p { max-width: 620px; color: #aeb5ca; font-size: 13px; line-height: 1.8; }
+.investigation-copy .investigation-lead { color: #e0e3f2; font-size: 16px; line-height: 1.65; }
+.investigation-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 15px; margin-top: 28px; }
+.investigation-note { color: #7e87a6; font-size: 9px; }
+.investigation-aside {
+  align-self: center; padding: 23px; border: 1px solid var(--line);
+  border-radius: 8px; background: rgba(7,10,23,.42);
+}
+.investigation-aside ul { list-style: none; margin: 16px 0 0; padding: 0; }
+.investigation-aside li {
+  display: flex; gap: 14px; align-items: flex-start;
+  padding: 14px 0; border-top: 1px solid var(--line);
+}
+.investigation-aside li>span { color: #a78bfa; font-size: 10px; font-weight: 800; }
+.investigation-aside li strong { display: block; color: #edf0ff; font-size: 12px; }
+.investigation-aside li small { display: block; margin-top: 4px; color: #858eaa; font-size: 10px; line-height: 1.5; }
+.investigation-safety {
+  margin: 15px 0 0; padding-top: 15px; border-top: 1px solid var(--line);
+  color: #929bb6; font-size: 10px; line-height: 1.7;
+}
+.investigation-safety strong { display: block; margin-bottom: 5px; color: #d5d9eb; font-size: 10px; }
+@media (max-width: 760px) {
+  .investigation-panel { grid-template-columns: 1fr; }
+  .investigation-aside { align-self: stretch; }
+}
+@media (max-width: 650px) {
+  .investigation-section { padding-top: 10px; }
+  .investigation-panel { padding: 26px 20px; gap: 26px; }
+  .investigation-copy h2 { font-size: clamp(38px,10vw,48px); }
+  .investigation-copy .investigation-lead { font-size: 14px; }
+  .investigation-actions { align-items: flex-start; flex-direction: column; }
+  .investigation-actions .button { width: 100%; justify-content: center; }
+  .investigation-aside { padding: 18px; }
+}
