@@ -17,16 +17,21 @@ The CMS is Git-backed. GitHub remains the source of truth; Pages CMS is the edit
 - Homepage and all five project pages
 - Privacy notice
 - Sitemap and robots.txt
-- New HTML article files under `site/blog/articles/`
+- New structured Markdown articles under `site/blog/articles/` (title, description, date, category, publish toggle and rich-text body)
 - Uploaded site media under `site/media/`
 
 The existing pages are exposed as HTML source editors to avoid silently converting the hand-built website into a different content system. Keep existing structural markup, shared CSS and shared JavaScript references intact when editing.
 
 ## Publishing articles
 
-Create an article in the Blog and news articles collection. Use a lowercase hyphenated slug for the filename. Article files are HTML documents and must include a complete HTML document with a unique title, meta description, canonical URL, Open Graph metadata, Twitter/X card metadata and relevant JSON-LD where appropriate.
+Create an article in the **Blog and news articles** collection. Pages CMS provides fields for title, description, publication date, category, article body and a **Publish this article** toggle. Use a lowercase hyphenated filename/slug.
 
-**Important:** the current static site does not yet have an automated blog index or Markdown-to-HTML publishing engine. The CMS article collection stores HTML files, but adding an article does not automatically add it to a blog listing or sitemap. Add the published URL to the sitemap and link it from the site before announcing it. This avoids promising automation that is not present.
+- Leave **Publish this article** off while drafting.
+- Turn it on when the article is ready to appear publicly.
+- Save the article to GitHub. The deployment workflow converts published Markdown articles into styled HTML pages, rebuilds the blog index at `/blog/` and refreshes the blog URLs in the sitemap.
+- Turning the publish toggle off removes that article from the generated public blog and sitemap on the next deployment.
+
+The generated article pages receive unique title, description, canonical, Open Graph and Twitter/X metadata. Review the rendered page after deployment before sharing it. The source article remains in `site/blog/articles/`; generated HTML is created during deployment and should not be edited directly.
 
 ## Google and search integrations
 
