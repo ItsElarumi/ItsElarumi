@@ -6,79 +6,43 @@ media:
     - image
     - document
 
-components:
-  seo:
-    type: object
-    label: Search and social metadata
-    fields:
-      - name: title
-        label: SEO title
-        type: string
-        required: true
-      - name: description
-        label: Meta description
-        type: text
-        required: true
-      - name: canonical
-        label: Canonical URL
-        type: string
-      - name: og_title
-        label: Open Graph title
-        type: string
-      - name: og_description
-        label: Open Graph description
-        type: text
-      - name: og_image
-        label: Social sharing image
-        type: image
-      - name: twitter_card
-        label: Twitter/X card type
-        type: select
-        options:
-          values:
-            - summary
-            - summary_large_image
-      - name: noindex
-        label: Hide from search engines
-        type: boolean
-
 content:
-  - name: site_files
-    label: Website pages and technical files
+  - name: website
+    label: Website pages and technical SEO
     type: group
     items:
       - name: homepage
-        label: Homepage (HTML)
+        label: Homepage (HTML source)
         type: file
         path: site/index.html
         format: code
       - name: digital_research
-        label: Digital Research page (HTML)
+        label: Digital Research page (HTML source)
         type: file
         path: site/projects/digital-research.html
         format: code
       - name: stockpilot
-        label: StockPilot page (HTML)
+        label: StockPilot page (HTML source)
         type: file
         path: site/projects/stockpilot.html
         format: code
       - name: elarumi_vr
-        label: Elarumi VR page (HTML)
+        label: Elarumi VR page (HTML source)
         type: file
         path: site/projects/elarumi-vr.html
         format: code
       - name: unstable_smp
-        label: Unstable SMP page (HTML)
+        label: Unstable SMP page (HTML source)
         type: file
         path: site/projects/unstable-smp.html
         format: code
       - name: web_experiments
-        label: Web Experiments page (HTML)
+        label: Web Experiments page (HTML source)
         type: file
         path: site/projects/web-experiments.html
         format: code
       - name: privacy
-        label: Privacy notice (HTML)
+        label: Privacy notice (HTML source)
         type: file
         path: site/privacy.html
         format: code
@@ -88,7 +52,7 @@ content:
         path: site/sitemap.xml
         format: code
       - name: robots
-        label: Robots rules
+        label: Robots.txt
         type: file
         path: site/robots.txt
         format: code
@@ -98,40 +62,21 @@ content:
     path: site/blog/articles
     filename: "{primary}.html"
     format: code
-    fields:
-      - name: title
-        type: string
-        required: true
-      - name: slug
-        type: string
-        required: true
-        pattern: "^[a-z0-9]+(?:-[a-z0-9]+)*$"
-      - name: summary
-        type: text
-      - name: category
-        type: string
-      - name: article_html
-        label: Full article HTML
-        type: code
-        options:
-          language: html
-  - name: assets
-    label: Brand and site assets
+    view:
+      primary: title
+      sort: title
+      order: asc
+  - name: site_assets
+    label: Site assets
     type: group
     items:
-      - name: media_library
-        label: Uploaded media
-        type: collection
-        path: site/media
-        filename: "{primary}"
-        format: raw
-        fields:
-          - name: file
-            type: file
+      - name: favicon
+        label: Favicon SVG
+        type: file
+        path: site/assets/favicon.svg
+        format: code
 
 settings:
-  content:
-    merge: true
   commit:
     templates:
       create: "content: add {filename}"
