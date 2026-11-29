@@ -116,6 +116,9 @@ I use projects to explore different problems, learn new approaches, and develop 
 
 ### 🔎 Investigative research & digital awareness
 
+<div align="center"><img src="assets/projects/digital-research.svg" width="100%" alt="Digital research — evidence, transparency and awareness"/></div>
+
+
 **Sanctioned Suicide OSINT**
 
 A public-interest research and awareness project documenting publicly available information relating to a harmful online service.
@@ -132,6 +135,9 @@ Areas of work include:
 
 ### 📈 Finance & data experimentation
 
+<div align="center"><img src="assets/projects/stockpilot.svg" width="100%" alt="StockPilot AI — research, analysis and paper trading"/></div>
+
+
 **StockPilot AI**
 
 A personal stock-research and paper-trading application experiment.
@@ -146,6 +152,9 @@ Exploration areas:
 
 ### 🌐 Social technology & virtual experiences
 
+<div align="center"><img src="assets/projects/elarumi-vr.svg" width="100%" alt="Elarumi VR — social spaces, creation and community"/></div>
+
+
 **Elarumi VR**
 
 An independent social VR concept exploring accessible, creative virtual spaces.
@@ -158,6 +167,9 @@ The direction includes:
 - Exploring how creation and community features could work together.
 
 ### 🎮 Gaming content & editing workflows
+
+<div align="center"><img src="assets/projects/unstable-smp.svg" width="100%" alt="Unstable SMP — story, pacing and short-form video"/></div>
+
 
 **Unstable SMP editing**
 
