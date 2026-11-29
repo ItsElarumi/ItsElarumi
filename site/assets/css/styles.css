@@ -73,3 +73,31 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   .skip-link { transition: none; }
 }
+
+
+/* Privacy-first Google Analytics consent prompt. */
+.analytics-consent {
+  position: fixed; z-index: 30; left: 20px; right: 20px; bottom: 20px;
+  display: flex; align-items: center; justify-content: space-between; gap: 22px;
+  max-width: 920px; margin-inline: auto; padding: 20px 22px;
+  border: 1px solid rgba(180,190,255,.24); border-radius: 10px;
+  background: rgba(13,16,33,.97); box-shadow: 0 18px 60px rgba(0,0,0,.45);
+  backdrop-filter: blur(18px);
+}
+.analytics-consent-copy { min-width: 0; }
+.analytics-consent-copy strong { display: block; font-size: 14px; color: #f5f6ff; }
+.analytics-consent-copy p { margin: 5px 0 0; max-width: 590px; color: #aeb5ca; font-size: 11px; line-height: 1.55; }
+.analytics-consent-actions { display: flex; flex: 0 0 auto; gap: 9px; }
+.analytics-consent-actions button {
+  min-height: 40px; padding: 9px 13px; border: 1px solid var(--line);
+  border-radius: 6px; background: transparent; color: #e1e4f6;
+  font: inherit; font-size: 11px; font-weight: 700; cursor: pointer;
+}
+.analytics-consent-actions .analytics-consent-accept {
+  border-color: transparent; background: linear-gradient(110deg,#a78bfa,#579eea); color: #090b18;
+}
+.analytics-consent-actions button:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 3px; }
+@media (max-width: 650px) {
+  .analytics-consent { left: 12px; right: 12px; bottom: 12px; align-items: stretch; flex-direction: column; gap: 13px; padding: 17px; }
+  .analytics-consent-actions { display: grid; grid-template-columns: 1fr 1fr; }
+}
