@@ -114,3 +114,22 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .analytics-settings-close{position:absolute;top:12px;right:14px;width:34px;height:34px;border:1px solid var(--line);border-radius:6px;background:transparent;color:#fff;font-size:22px;cursor:pointer}
 .analytics-settings-card .analytics-consent-actions{margin-top:20px}
 @media(max-width:650px){.analytics-settings-trigger{left:12px;bottom:12px}.analytics-consent{bottom:58px}.analytics-settings-card{padding:25px 20px}}
+
+/* Discord community links: consistent, visible and keyboard accessible. */
+.discord-header-link {
+  flex: 0 0 auto; margin-left: 12px; padding: 10px 14px;
+  border: 1px solid rgba(167,139,250,.48); border-radius: 6px;
+  color: #d9ccff; font-size: 10px; font-weight: 800;
+  letter-spacing: .04em; text-decoration: none; white-space: nowrap;
+  transition: background .2s ease, border-color .2s ease, color .2s ease;
+}
+.discord-header-link:hover { background: #a78bfa18; border-color: #a78bfa; color: #fff; }
+.discord-footer-link {
+  display: inline-flex; align-items: center; color: #aeb6d2;
+  font-size: 9px; letter-spacing: .08em; text-decoration: none;
+}
+.discord-footer-link:hover { color: var(--blue); }
+@media (max-width: 650px) {
+  .discord-header-link { display: none; }
+  .discord-footer-link { margin-top: 8px; }
+}
