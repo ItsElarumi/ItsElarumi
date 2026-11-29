@@ -91,6 +91,7 @@ def shell(title: str, description: str, canonical: str, content: str, blog_root:
     <span class="footer-motto">BEYOND THE GAME. BEYOND EXPECTATIONS.</span>
     <div class="footer-meta"><a href="{blog_root}blog/">All articles ↗</a><span>© {date.today().year} ELARUMI</span></div>
   </div></footer>
+  <script src="{blog_root}assets/js/site.js"></script>
 </body>
 </html>
 """
