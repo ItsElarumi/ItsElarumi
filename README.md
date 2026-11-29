@@ -188,18 +188,17 @@ I also experiment with websites, forms, dashboards, small utilities, and backend
 
 ## 06 — Project Directory
 
-I maintain a dedicated documentation area for selected projects, experiments, and creative workflows. Each page explains its purpose, scope, current state, technical or creative approach, limitations, and a staged roadmap.
+Explore the Elarumi portfolio, including detailed project pages, folder-level guides, architecture diagrams, and development roadmaps.
 
-**[Explore the complete Elarumi Project Directory →](projects/README.md)**
+**[Open the Elarumi Project Portfolio →](projects/README.md)**
 
-The directory currently covers:
-- [Digital Research & Awareness](projects/digital-research.md)
-- [StockPilot AI](projects/stockpilot.md)
-- [Elarumi VR](projects/elarumi-vr.md)
-- [Unstable SMP Editing](projects/unstable-smp.md)
-- [Independent Web Experiments](projects/web-experiments.md)
+- [Digital Research & Awareness](projects/digital-research/README.md)
+- [StockPilot AI](projects/stockpilot/README.md)
+- [Elarumi VR](projects/elarumi-vr/README.md)
+- [Unstable SMP Editing](projects/unstable-smp/README.md)
+- [Independent Web Experiments](projects/web-experiments/README.md)
 
-Project pages distinguish concepts and experiments from verified releases. Roadmap items are intentions, not claims that features are already implemented.
+**Portfolio documentation:** [Architecture](docs/architecture.md) · [Design system](docs/design-system.md) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md)
 
 ## 07 — How I Approach Projects
 
