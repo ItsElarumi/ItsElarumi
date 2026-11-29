@@ -169,6 +169,13 @@ def main():
         ET.SubElement(node, f"{{{NS}}}changefreq").text = "monthly"
         ET.SubElement(node, f"{{{NS}}}priority").text = "0.6"
     tree.write(sitemap_path, encoding="utf-8", xml_declaration=True)
+
+    # Markdown files are CMS source, not public website content. Remove them
+    # from the deployment workspace after every article has been processed.
+    # This only changes the Actions checkout/artifact, never the Git repository.
+    for source_path in ARTICLES.glob("*.md"):
+        source_path.unlink()
+
     print(f"Built blog index and {len(articles)} published article(s).")
 
 
