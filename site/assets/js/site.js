@@ -83,4 +83,27 @@
 
   if (search) search.addEventListener("input", filterProjects);
   filterProjects();
+
+  // Register the site-wide updater. The deploy workflow replaces BUILD_ID
+  // on every deployment so browsers install the newest worker immediately.
+  const BUILD_ID = "__BUILD_ID__";
+  if ("serviceWorker" in navigator && window.isSecureContext) {
+    const scriptUrl = document.currentScript && document.currentScript.src;
+    if (scriptUrl) {
+      const siteRoot = new URL("../../", scriptUrl);
+      const workerUrl = new URL("service-worker.js", siteRoot);
+      workerUrl.searchParams.set("build", BUILD_ID);
+      navigator.serviceWorker.register(workerUrl.href, {
+        scope: siteRoot.pathname,
+        updateViaCache: "none"
+      }).then(registration => {
+        registration.update().catch(() => {});
+        document.addEventListener("visibilitychange", () => {
+          if (document.visibilityState === "visible") registration.update().catch(() => {});
+        });
+      }).catch(error => {
+        console.warn("Elarumi cache updater could not be registered:", error);
+      });
+    }
+  }
 })();
