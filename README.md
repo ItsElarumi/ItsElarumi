@@ -189,7 +189,7 @@ I also experiment with websites, forms, dashboards, small utilities, and backend
 
 ## 06 — Website
 
-**[Visit the Elarumi website →](https://itselarumi.github.io/ItsElarumi/)** — a standalone portfolio with project discovery and individual project pages. The website source lives in `site/` and is deployed through GitHub Actions.
+**[Visit the Elarumi website →](https://itselarumi.github.io/ItsElarumi/)** — a standalone portfolio with project discovery and individual project pages. The website source lives in `site/` and is deployed through GitHub Actions. [Deployment guide](docs/website-deployment.md).
 
 ## 06 — Project Directory
 
