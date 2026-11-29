@@ -134,7 +134,7 @@ def main():
     <div class="info-row"><span>CREATOR</span><strong>Elarumi</strong></div>
   </aside>
 </section>"""
-        html = shell(article["title"], article["description"], url, article_content, "../../")
+        html = shell(article["title"], article["description"], url, article_content, "../")
         (BLOG / f"{article['slug']}.html").write_text(html, encoding="utf-8")
 
     listing = f"""<section class="page-hero">
