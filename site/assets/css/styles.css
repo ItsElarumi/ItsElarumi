@@ -6,3 +6,70 @@
 
 /* Ensure filtered cards are actually removed from layout. */
 .project-card[hidden]{display:none}
+
+
+/* Refinement pass: typography, focus visibility, navigation and responsive polish. */
+:root {
+  --text-soft: #c2c7dc;
+  --focus-ring: #75d7f5;
+}
+body { text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { text-wrap: balance; }
+p { text-wrap: pretty; }
+a, button, input { -webkit-tap-highlight-color: transparent; }
+a:focus-visible, button:focus-visible, input:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 4px;
+}
+.skip-link {
+  position: fixed; top: 12px; left: 12px; z-index: 20;
+  padding: 10px 14px; border-radius: 6px;
+  background: #f5f6ff; color: #090b18; font-size: 13px; font-weight: 800;
+  transform: translateY(-160%); transition: transform .18s ease;
+}
+.skip-link:focus { transform: translateY(0); }
+.hero h1 { max-width: 760px; }
+.hero-lead { color: var(--text-soft); max-width: 510px; }
+.section-kicker, .eyebrow { line-height: 1.6; }
+.section-heading p { max-width: 560px; }
+.project-card { min-width: 0; }
+.project-card h3 { text-wrap: balance; }
+.search-box:focus-within {
+  border-color: #a78bfa9c;
+  box-shadow: 0 0 0 3px #a78bfa16;
+}
+.search-box input:focus-visible { outline: none; }
+.filter-chip { min-height: 38px; padding-inline: 15px; }
+.filter-chip:focus-visible { outline-offset: 3px; }
+.project-card[hidden] { display: none !important; }
+.footer-inner { padding-block: 18px; }
+.footer-meta { display: flex; align-items: center; gap: 20px; }
+.footer-meta a {
+  color: #aeb6d2; font-size: 9px; letter-spacing: .08em;
+  transition: color .2s ease;
+}
+.footer-meta a:hover { color: var(--blue); }
+.footer-motto { text-align: center; }
+@media (max-width: 850px) {
+  .hero h1 { font-size: clamp(68px, 10vw, 104px); }
+  .hero-meta { flex-wrap: wrap; }
+  .about-grid { gap: 38px; }
+}
+@media (max-width: 650px) {
+  .hero h1 { font-size: clamp(66px, 17vw, 98px); }
+  .hero-meta { font-size: 8px; }
+  .section-block h2, .contact-panel h2 { font-size: clamp(39px, 10vw, 48px); }
+  .filter-list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .filter-chip { padding: 8px 7px; font-size: 9px; }
+  .footer-inner { align-items: flex-start; }
+  .footer-motto { width: 100%; order: 3; text-align: left; }
+  .footer-meta { margin-left: auto; flex-direction: column; align-items: flex-end; gap: 5px; }
+}
+@media (max-width: 380px) {
+  .brand { gap: 8px; font-size: 12px; }
+  .hero-actions .button { padding: 12px 14px; }
+  .filter-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .skip-link { transition: none; }
+}
